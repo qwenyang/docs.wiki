@@ -2,13 +2,13 @@
 
 (1) 先git clone 下大的仓库service, 当前目录的结构如下，每个目录其实都是独立的
 
-tree -L 1
-|-- face_recognition
-|-- pgc_detail
-|-- pgc_relate_info
-|-- pre-deploy.sh
-|-- pull_push
-|-- relate_recommend_json
+tree -L 1  
+|-- face_recognition  
+|-- pgc_detail  
+|-- pgc_relate_info  
+|-- pre-deploy.sh  
+|-- pull_push  
+|-- relate_recommend_json  
 
 (2) 将 relate_recommend_json目录推送到新创建的远程小仓库
 
