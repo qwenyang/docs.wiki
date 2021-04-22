@@ -1,4 +1,4 @@
-1. 从子目录push到远程仓库
+### 1. 从子目录push到远程仓库
 
 (1) 先git clone 下大的仓库service, 当前目录的结构如下，每个目录其实都是独立的
 
@@ -18,4 +18,4 @@ git subtree push -P relate_recommend_json git@git.woa.com:video_keting_recommend
 
 git@git.woa.com:video_keting_recommend/relate_recommend_json.git 是新创建的独立小仓库
 
-master是新小仓库的分支
+master是小仓库的分支
