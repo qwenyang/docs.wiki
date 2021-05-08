@@ -4,4 +4,4 @@
 
     NULL->XXX 会发生什么？   直接coredump掉
 
-2）NULL ， nullptr ， 0 的区别
+2) NULL ， nullptr ， 0 的区别
